@@ -288,8 +288,8 @@ MIT License - ver archivo `LICENSE` para más detalles
 ## 👤 Autor
 
 [Tu nombre]
-- GitHub: [@tuusuario](https://github.com/tuusuario)
-- LinkedIn: [Tu perfil]
+- GitHub: https://github.com/JuanLadinoMoreno
+- LinkedIn: https://www.linkedin.com/in/juansim%C3%B3nladino/
 
 ## 🙏 Agradecimientos
 
@@ -299,4 +299,4 @@ MIT License - ver archivo `LICENSE` para más detalles
 
 ---
 
-**Creado con ❤️ para portfolio y búsqueda de empleo**
+**Creado con ❤️ por Juan Ladino**
