@@ -244,10 +244,7 @@ Este MCP server se conecta a una API REST que implementa:
 
 ## 🧪 Testing
 
-Tests aún en desarrollo. Puedes ejecutar:
-```bash
-npm test
-```
+Tests aún en desarrollo.
 
 ## 📝 Logs
 
@@ -281,13 +278,9 @@ Las contribuciones son bienvenidas. Por favor:
 4. Push a la rama (`git push origin feature/AmazingFeature`)
 5. Abre un Pull Request
 
-## 📄 Licencia
-
-MIT License - ver archivo `LICENSE` para más detalles
-
 ## 👤 Autor
 
-[Tu nombre]
+Juan Simón Ladino Moreno
 - GitHub: https://github.com/JuanLadinoMoreno
 - LinkedIn: https://www.linkedin.com/in/juansim%C3%B3nladino/
 
