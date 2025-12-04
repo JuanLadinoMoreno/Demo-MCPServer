@@ -17,10 +17,10 @@ export async function authMiddleware(req: Request, res: Response, next: NextFunc
             return next();
         }
 
-        //  if (req.body?.method === "initialize") {
-        //     logger.info("Intercept initialize → requesting OAuth flow");
-        //     return res.status(401).set(WWWHeader.HeaderKey, WWWHeader.HeaderValue).end();
-        // }
+         if (req.body?.method === "initialize") {
+            logger.info("Intercept initialize → requesting OAuth flow");
+            return res.status(401).set(WWWHeader.HeaderKey, WWWHeader.HeaderValue).end();
+        }
 
 
 
@@ -47,9 +47,9 @@ export async function authMiddleware(req: Request, res: Response, next: NextFunc
                             }
                         }
                     });
-            }
-            // throw new Error('Missing or invalid Bearer token');
-            return res.status(401).set(WWWHeader.HeaderKey, WWWHeader.HeaderValue).end();
+                    // throw new Error('Missing or invalid Bearer token');
+                    return res.status(401).set(WWWHeader.HeaderKey, WWWHeader.HeaderValue).end();
+                }
         }
 
         //validacion nbf
